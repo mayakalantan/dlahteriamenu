@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#D29595">
+  <title>DLAH TERIA | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="topbar">
+      <span class="topbar-label" data-ar="قائمة الكافتيريا" data-en="CAFETERIA MENU">قائمة الكافتيريا</span>
+      <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">EN</button>
+    </div>
+    <div class="brand">
+      <img class="brand-logo" src="assets/dlah-teria-logo-white.png" alt="Dlah Teria coffee cup logo">
+      <p class="eyebrow">WELCOME TO</p>
+      <h1>DLAH TERIA</h1>
+      <p class="hero-subtitle" data-ar="قائمة الطعام والمشروبات" data-en="FOOD & DRINKS MENU">قائمة الطعام والمشروبات</p>
+    </div>
+    <div class="hero-bottom"><span></span><span></span><span></span></div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro">
+      <div>
+        <p class="section-kicker" data-ar="اختاري طلبك" data-en="FIND YOUR FAVORITE">اختاري طلبك</p>
+        <h2 data-ar="قائمة المنيو" data-en="Our Menu">قائمة المنيو</h2>
+      </div>
+      <p class="intro-note" data-ar="تصفحي الأصناف والأسعار بكل سهولة." data-en="Browse our items and prices with ease.">تصفحي الأصناف والأسعار بكل سهولة.</p>
+    </section>
+
+    <nav class="category-nav" id="categoryNav" aria-label="Menu categories">
+      <button class="category-btn active" data-category="all" data-ar="الكل" data-en="All">الكل</button>
+      <button class="category-btn" data-category="sandwiches" data-ar="ساندوتشات" data-en="Sandwiches">ساندوتشات</button>
+      <button class="category-btn" data-category="hot" data-ar="مشروبات حارة" data-en="Hot Drinks">مشروبات حارة</button>
+      <button class="category-btn" data-category="cold" data-ar="مشروبات باردة" data-en="Cold Drinks">مشروبات باردة</button>
+      <button class="category-btn" data-category="sweets" data-ar="حلويات" data-en="Sweets">حلويات</button>
+      <button class="category-btn" data-category="extras" data-ar="إضافات" data-en="Extras">إضافات</button>
+    </nav>
+
+    <div id="menuSections" class="menu-sections"></div>
+
+    <footer class="footer">
+      <img src="assets/dlah-teria-logo-white.png" alt="" class="footer-logo">
+      <strong>DLAH TERIA</strong>
+      <span data-ar="نتمنى لكم وقتًا ممتعًا" data-en="Enjoy your time">نتمنى لكم وقتًا ممتعًا</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

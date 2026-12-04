@@ -1,0 +1,67 @@
+*{box-sizing:border-box}
+:root{
+  --rose:#D29595;
+  --rose-dark:#A96F70;
+  --rose-light:#F1DADA;
+  --cream:#FBF7F2;
+  --paper:#FFFFFF;
+  --ink:#493B39;
+  --muted:#897775;
+  --line:#EADDDD;
+  --shadow:0 12px 34px rgba(91,54,54,.08);
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Cairo",sans-serif}
+button{font:inherit}
+.hero{background:var(--rose);color:#fff;min-height:360px;padding:22px max(6vw,22px) 0;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.18);border-radius:50%;pointer-events:none}
+.hero:before{width:360px;height:360px;top:-220px;inset-inline-start:-90px}
+.hero:after{width:260px;height:260px;bottom:-200px;inset-inline-end:-70px}
+.topbar{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;max-width:1100px;margin:auto}
+.topbar-label{font-size:13px;letter-spacing:1.4px;font-weight:700;opacity:.9}
+.language-switch{border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.12);color:#fff;border-radius:30px;padding:8px 17px;font-family:"DM Sans",sans-serif;font-weight:800;cursor:pointer;transition:.2s}
+.language-switch:hover{background:#fff;color:var(--rose-dark)}
+.brand{position:relative;z-index:1;text-align:center;padding:28px 0 46px}
+.brand-logo{width:86px;height:112px;object-fit:contain;display:block;margin:0 auto 8px}
+.eyebrow{font:700 11px "DM Sans",sans-serif;letter-spacing:4px;margin:0 0 4px;opacity:.85}
+h1{font:800 clamp(38px,7vw,64px)/1 "DM Sans",sans-serif;letter-spacing:1.5px;margin:0}
+.hero-subtitle{font-size:15px;font-weight:600;margin:14px 0 0;opacity:.95}
+.hero-bottom{height:9px;display:flex;gap:7px;justify-content:center;position:relative;z-index:1}
+.hero-bottom span{width:35px;height:4px;background:rgba(255,255,255,.55);border-radius:9px}
+.page-shell{max-width:1100px;margin:auto;padding:0 24px}
+.intro{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:48px 0 24px}
+.section-kicker{color:var(--rose-dark);font-size:12px;font-weight:800;letter-spacing:1px;margin:0 0 4px}
+.intro h2{font-size:30px;line-height:1.3;margin:0;font-weight:800}
+.intro-note{color:var(--muted);font-size:14px;margin:0 0 5px}
+.category-nav{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 18px;scrollbar-width:thin}
+.category-btn{white-space:nowrap;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:10px 20px;font-weight:700;font-size:14px;cursor:pointer;transition:.2s}
+.category-btn:hover,.category-btn.active{background:var(--rose-dark);border-color:var(--rose-dark);color:#fff;box-shadow:0 5px 14px rgba(169,111,112,.18)}
+.menu-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-bottom:50px}
+.menu-section{background:var(--paper);border:1px solid rgba(210,149,149,.18);border-radius:20px;padding:22px 22px 12px;box-shadow:var(--shadow);min-width:0}
+.menu-section[hidden]{display:none}
+.section-heading{display:flex;align-items:center;gap:12px;margin:0 0 13px;padding-bottom:13px;border-bottom:1px solid var(--line)}
+.section-icon{width:42px;height:42px;display:grid;place-items:center;background:var(--rose-light);border-radius:14px;font-size:20px}
+.section-heading h3{font-size:19px;margin:0;font-weight:800}
+.section-heading p{font:600 10px "DM Sans",sans-serif;letter-spacing:1.5px;color:var(--rose-dark);margin:1px 0 0}
+.menu-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed #eee3e1}
+.menu-item:last-child{border-bottom:0}
+.item-name{font-size:14px;font-weight:600;line-height:1.6}
+.item-price{flex-shrink:0;min-width:42px;text-align:center;background:#F8EEEE;color:var(--rose-dark);font:800 13px "DM Sans",sans-serif;padding:6px 9px;border-radius:9px}
+.footer{background:var(--rose-dark);color:#fff;border-radius:20px 20px 0 0;text-align:center;padding:25px 20px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.footer-logo{width:28px;height:36px;object-fit:contain}
+.footer strong{font:800 15px "DM Sans",sans-serif;letter-spacing:1px}
+.footer span{width:100%;font-size:12px;opacity:.85}
+html[dir="ltr"] body{font-family:"DM Sans","Cairo",sans-serif}
+html[dir="ltr"] .item-name,html[dir="ltr"] .intro-note,html[dir="ltr"] .hero-subtitle{font-family:"DM Sans","Cairo",sans-serif}
+@media(max-width:700px){
+ .hero{min-height:320px;padding-inline:20px}
+ .brand{padding:24px 0 38px}
+ .brand-logo{width:70px;height:90px}
+ .page-shell{padding:0 16px}
+ .intro{padding:34px 0 20px;display:block}
+ .intro h2{font-size:26px}
+ .intro-note{margin-top:8px}
+ .menu-sections{grid-template-columns:1fr;gap:14px}
+ .menu-section{padding:18px 17px 9px}
+ .category-btn{padding:9px 16px;font-size:13px}
+}
